@@ -1,6 +1,6 @@
 # Türkçe Tweet'lerde Hakaret ve Hedef Sınıflandırma
 
-Türkçe tweet'lerde saldırgan dilin tespit edilmesi ve saldırının kime yönelik olduğunun (kişi, grup/kurum ya da hedefsiz) belirlenmesi için üç farklı yapay sinir ağı modelinin karşılaştırıldığı bir çalışma. Proje, Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği bölümü BIL 433 Yapay Sinir Ağları dersi kapsamında hazırlanmıştır.
+Türkçe tweet'lerde saldırgan dilin tespit edilmesi ve saldırının kime yönelik olduğunun (kişi, grup/kurum ya da hedefsiz) belirlenmesi için üç farklı yapay sinir ağı modelinin karşılaştırıldığı bir çalışma. Proje, Necmettin Erbakan Üniversitesi Bilgisayar Mühendisliği bölümü  Yapay Sinir Ağları dersi kapsamında hazırlanmıştır.
 
 ![Demo arayüzü](docs/demo.png)
 
