@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn==1.9.1
+matplotlib
+seaborn
+openpyxl
+joblib
+torch
+transformers
+gradio
+opentelemetry-api==1.45.0
+ipykernel

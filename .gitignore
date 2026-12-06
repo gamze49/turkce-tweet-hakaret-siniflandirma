@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+modeller/
+veri/
+*.tsv.gz
+
+ekran_goruntuleri/
